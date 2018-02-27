@@ -14,17 +14,22 @@
 - [ ] Catalog / Product Relations ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogProductLink/catalogProductLink.html))
 - [x] Catalog / Product Reviews
 - [ ] Catalog / Product Tags ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogProductTag/catalogProductTag.html))
-- [ ] Catalog / Search
+- [ ] Catalog / Products / Compare
+- [ ] Catalog / Products / Wishlist
+- [ ] Catalog / Search Terms
 - [x] Cart ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/checkout/cart/cart.html), [REST](https://github.com/AOEpeople/Aoe_CartApi) but incomplete?)
 - [ ] Cart Coupons ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/checkout/cartCoupon/cartCoupon.html))
 - [ ] Checkout ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/checkout/cart/cart.order.html))
 - [x] CMS Blocks
 - [x] CMS Pages
+- [ ] Contact Us
 - [x] Customers ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/customer/customer.html), [REST](http://devdocs.magento.com/guides/m1x/api/rest/Resources/resource_customers.html))
 - [x] Customers / Address ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/customer/customerAddress/customerAddress.html), [REST](http://devdocs.magento.com/guides/m1x/api/rest/Resources/resource_customer_addresses.html))
 - [ ] Customers / Groups ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/customer/customer_group.html))
 - [ ] Directory of countries and regions ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/directory/directory.html))
 - [x] Inventory ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalogInventory/Inventory.html), [REST](http://devdocs.magento.com/guides/m1x/api/rest/Resources/inventory.html))
+- [ ] Newsletters
+- [ ] Reports
 - [x] Sales Orders ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/sales/salesOrder/salesOrder.html), [REST](http://devdocs.magento.com/guides/m1x/api/rest/Resources/Orders/sales_orders.html))
 - [ ] Sales Orders / Credit Memos ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/sales/salesOrderCreditMemo/salesOrderCreditMemo.html))
 - [ ] Sales Orders / Invoice ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/sales/salesOrderInvoice/salesOrderInvoice.html))
@@ -41,5 +46,7 @@ This uses SOAP code but does not require SOAP permissions to be set up and provi
 Mostly for admins' benefit but also for error messages.
 - **Flat tables**  
 Currently only for categories and products.  Need to restrict attributes used.
+- **Catalog search**  
+Different from merely querying a product list, multiple fields are covered and there is a fulltext index involved.  Searching creates statistics.
 - **Customer ID**  
 How does each customer know who they are?
