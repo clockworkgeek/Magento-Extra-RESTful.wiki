@@ -49,7 +49,8 @@ Mostly for admins' benefit but also for error messages.
 - **Flat tables**  
 Currently only for categories and products.  Need to restrict attributes used.
 - **Link header for pagination**  
-[RFC5988](https://tools.ietf.org/html/rfc5988). [Example](https://developer.github.com/v3/#pagination)
+[RFC5988](https://tools.ietf.org/html/rfc5988)  
+[Example](https://developer.github.com/v3/#pagination)
 - **Catalog search**  
 Different from merely querying a product list, multiple fields are covered and there is a fulltext index involved.  Searching creates statistics.
 - **Customer ID**  
