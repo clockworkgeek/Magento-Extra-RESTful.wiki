@@ -2,10 +2,10 @@
 
 - [x] Core / Stores ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/miscellaneous/store.list.html))
 - [ ] Core / Magento info ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/miscellaneous/magento.info.html))
-- [ ] Core / URL Rewrites (read-only)
+- [x] Core / URL Rewrites (incomplete)
 - [x] Catalog / Category ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogCategory/catalogCategory.html))
 - [x] Catalog / Category Tree ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogCategory/catalog_category.tree.html))
-- [ ] Catalog / Category Products ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogCategory/catalog_category.assignedProducts.html), [REST](http://devdocs.magento.com/guides/m1x/api/rest/Resources/Products/products.html#RESTAPI-Resource-Products-HTTPMethod-GET-products-categoryid--id) but not for anchored categories)
+- [x] Catalog / Category Products ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogCategory/catalog_category.assignedProducts.html), [REST](http://devdocs.magento.com/guides/m1x/api/rest/Resources/Products/products.html#RESTAPI-Resource-Products-HTTPMethod-GET-products-categoryid--id) but not for anchored categories)
 - [x] Catalog / Products ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogProduct/catalogProduct.html), [REST](http://devdocs.magento.com/guides/m1x/api/rest/Resources/Products/product_categories.html))
 - [x] Catalog / Product Images ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogProductAttributeMedia/productImages.html), [REST](http://devdocs.magento.com/guides/m1x/api/rest/Resources/Products/product_images.html))
 - [ ] Catalog / Product Attributes ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogProductAttributeSet/productAttributeSet.html))
@@ -41,7 +41,7 @@
 At minimum there should be one of `ETag` or `Last-Modified` header.  Also `Cache-Control: public` for not-so-dynamic shared resources such as Catalog data.  Cart data is private and dynamic so definitely no caching there.  Customer orders are private but mostly static so can be cached.  Web server and client handle negotiation themselves but Apache still calls PHP then possibly discards the body, we can save some processing by checking conditional headers too.
 - **composer.json and other publishing**
 - **Wrap Api resources as Api2 resources**  
-This uses SOAP code but does not require SOAP permissions to be set up and provides some validation for free.
+Use SOAP code but not require SOAP permissions and get some validation for free.
 - **Multi-calls**  
 Probably for admin only.
 - **Internationalisation**  
