@@ -42,6 +42,8 @@ At minimum there should be one of `ETag` or `Last-Modified` header.  Also `Cache
 - **composer.json and other publishing**
 - **Wrap Api resources as Api2 resources**  
 This uses SOAP code but does not require SOAP permissions to be set up and provides some validation for free.
+- **Multi-calls**  
+Probably for admin only.
 - **Internationalisation**  
 Mostly for admins' benefit but also for error messages.
 - **Flat tables**  
