@@ -50,3 +50,5 @@ Currently only for categories and products.  Need to restrict attributes used.
 Different from merely querying a product list, multiple fields are covered and there is a fulltext index involved.  Searching creates statistics.
 - **Customer ID**  
 How does each customer know who they are?
+- **Split into more projects**  
+Maybe there are too many resources.  Maybe devs don't want to install all at once.
