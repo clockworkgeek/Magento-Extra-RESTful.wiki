@@ -6,7 +6,7 @@
 - [x] Catalog / Category ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogCategory/catalogCategory.html))
 - [x] Catalog / Category Tree ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogCategory/catalog_category.tree.html))
 - [x] Catalog / Category Products ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogCategory/catalog_category.assignedProducts.html), [REST](http://devdocs.magento.com/guides/m1x/api/rest/Resources/Products/products.html#RESTAPI-Resource-Products-HTTPMethod-GET-products-categoryid--id) but not for anchored categories)
-- [x] Catalog / Products ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogProduct/catalogProduct.html), [REST](http://devdocs.magento.com/guides/m1x/api/rest/Resources/Products/product_categories.html))
+- [x] Catalog / Products ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogProduct/catalogProduct.html), [REST](http://devdocs.magento.com/guides/m1x/api/rest/Resources/Products/products.html))
 - [x] Catalog / Product Images ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogProductAttributeMedia/productImages.html), [REST](http://devdocs.magento.com/guides/m1x/api/rest/Resources/Products/product_images.html))
 - [ ] Catalog / Product Attributes ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogProductAttributeSet/productAttributeSet.html))
 - [ ] Catalog / Product Custom Options ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogProductCustomOption/catalogProductCustomOption.html))
