@@ -8,7 +8,7 @@
 - [x] Catalog / Category Products ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogCategory/catalog_category.assignedProducts.html), [REST](http://devdocs.magento.com/guides/m1x/api/rest/Resources/Products/products.html#RESTAPI-Resource-Products-HTTPMethod-GET-products-categoryid--id) but not for anchored categories)
 - [x] Catalog / Products ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogProduct/catalogProduct.html), [REST](http://devdocs.magento.com/guides/m1x/api/rest/Resources/Products/products.html))
 - [x] Catalog / Product Images ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogProductAttributeMedia/productImages.html), [REST](http://devdocs.magento.com/guides/m1x/api/rest/Resources/Products/product_images.html))
-- [ ] Catalog / Product Attributes ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogProductAttributeSet/productAttributeSet.html))
+- [ ] Catalog / Product Attributes ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogProductAttribute/catalogProductAttribute.html))
 - [ ] Catalog / Product Custom Options ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogProductCustomOption/catalogProductCustomOption.html))
 - [ ] Catalog / Product Downloadable Links ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogProductDownloadableLink/catalogProductDownloadableLink.html))
 - [ ] Catalog / Product Relations ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogProductLink/catalogProductLink.html))
@@ -38,7 +38,7 @@
 ### More features to think about
 - **Documentation**
 - **Caching**  
-At minimum there should be one of `ETag` or `Last-Modified` header.  Also `Cache-Control: public` for not-so-dynamic shared resources such as Catalog data.  Cart data is private and dynamic so definitely no caching there.  Customer orders are private but mostly static so can be cached.  Web server and client handle negotiation themselves but Apache still calls PHP then possibly discards the body, we can save some processing by checking conditional headers too.
+At minimum there should be one of `ETag` or `Last-Modified` header.  Also `Cache-Control: public` for not-so-dynamic shared resources such as Catalog data.  Cart data is private and dynamic so definitely no caching there.  Customer orders are private but mostly static so can be cached.  Web server and client handle negotiation between them but Apache still calls PHP then possibly discards the body, we can save some processing by checking conditional headers too.
 - **composer.json and other publishing**
 - **Wrap Api resources as Api2 resources**  
 Use SOAP code but not require SOAP permissions and get some validation for free.
@@ -46,14 +46,14 @@ Use SOAP code but not require SOAP permissions and get some validation for free.
 Probably for admin only.
 - **Internationalisation**  
 Mostly for admins' benefit but also for error messages.
-- **Flat tables**  
+- [x] **Flat tables**  
 Currently only for categories and products.  Need to restrict attributes used.
 - **Link header for pagination**  
 [RFC5988](https://tools.ietf.org/html/rfc5988)  
 [Example](https://developer.github.com/v3/#pagination)
 - **Catalog search**  
 Different from merely querying a product list, multiple fields are covered and there is a fulltext index involved.  Searching creates statistics.
-- **Customer ID**  
+- [x] **Customer ID**  
 How does each customer know who they are?
 - **Split into more projects**  
 Maybe there are too many resources.  Maybe devs don't want to install all at once.
