@@ -70,7 +70,7 @@ $query = http_build_query([
 echo '/api/rest/category_trees?', $query;
 ```
 
-This produces an unwieldily looking `/api/rest/category_trees?attrs%5B0%5D=name&attrs%5B1%5D=url_path&filter%5B0%5D%5Battribute%5D=level&filter%5B0%5D%5Bgt%5D=1` but the result is perfect:
+This produces an unwieldily looking string (`/api/rest/category_trees?attrs%5B0%5D=name&attrs%5B1%5D=url_path&filter%5B0%5D%5Battribute%5D=level&filter%5B0%5D%5Bgt%5D=1`) but the result is perfect:
 
 ```
 [
