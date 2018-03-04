@@ -65,3 +65,5 @@ Customer session acts as authentication
 2-legged OAuth
 - <https://github.com/AOEpeople/Aoe_CartApi>  
 Cart resource
+- <https://github.com/AOEpeople/Aoe_Api2>  
+Customer login
