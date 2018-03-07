@@ -9,9 +9,9 @@
 - [x] Catalog / Products ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogProduct/catalogProduct.html), [REST](http://devdocs.magento.com/guides/m1x/api/rest/Resources/Products/products.html))
 - [x] Catalog / Product Images ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogProductAttributeMedia/productImages.html), [REST](http://devdocs.magento.com/guides/m1x/api/rest/Resources/Products/product_images.html))
 - [ ] Catalog / Product Attributes ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogProductAttribute/catalogProductAttribute.html))
-- [ ] Catalog / Product Custom Options ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogProductCustomOption/catalogProductCustomOption.html))
+- [x] Catalog / Product Custom Options ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogProductCustomOption/catalogProductCustomOption.html))
 - [ ] Catalog / Product Downloadable Links ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogProductDownloadableLink/catalogProductDownloadableLink.html))
-- [ ] Catalog / Product Relations ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogProductLink/catalogProductLink.html))
+- [x] Catalog / Product Relations ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogProductLink/catalogProductLink.html))
 - [x] Catalog / Product Reviews
 - [ ] Catalog / Product Tags ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogProductTag/catalogProductTag.html))
 - [ ] Catalog / Products / Compare
