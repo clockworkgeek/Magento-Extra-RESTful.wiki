@@ -324,7 +324,8 @@ class My_Module_Model_Country_Rest_Admin_V1 extends My_Module_Model_Country
 
     protected function _update($data)
     {
-        $this->getWorkingModel()->setData($data)->save();
+        $id = $this->getRequest()->getParam('id');
+        $this->getWorkingModel()->loadByCode($id)->setData($data)->save();
         // responds with a simple '200 OK' and no body
     }
 
@@ -332,7 +333,7 @@ class My_Module_Model_Country_Rest_Admin_V1 extends My_Module_Model_Country
     {
         foreach ($collection as $data)
         {
-            $this->_update($data);
+            $this->getWorkingModel()->loadByCode($data['country_id'])->setData($data)->save();
             $this->_successMessage('Updated', Mage_Api2_Model_Server::HTTP_OK)
         }
         // responds with JSON or XML document that has several 'Updated' messages
