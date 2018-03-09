@@ -143,7 +143,7 @@ A whitelist of attribute codes to be allowed both in _System > Web Services > RE
 
 ### Exclude Attributes
 
-A blacklist of attribute codes to be disallowed from both _System > Web Services > REST - Attributes_ and in practice.  Has no effect when `include_attributes` is used.  You should specify attribute codes for each user type (guest/customer/admin) and operation (read/write).
+A blacklist of attribute codes to be disallowed from both _System > Web Services > REST - Attributes_ and in practice.  You should specify attribute codes for each user type (guest/customer/admin) and operation (read/write).
 
 ```xml
 <config>
