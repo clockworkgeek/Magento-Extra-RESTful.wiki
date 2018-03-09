@@ -289,7 +289,7 @@ Directory information is typically not writable and so out of scope for this exa
                 <exclude_attributes>
                     <admin>
                         <write>
-                            <country_id>1</country_id>
+                            <name>1</name>
                         </write>
                     </admin>
                 </exclude_attributes>
