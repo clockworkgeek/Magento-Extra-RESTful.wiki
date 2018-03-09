@@ -1,4 +1,4 @@
-For this extended example let's develop a countries API.  The existing Directory module helpfully provides much of what we need.  In particular; a single country is represented by `Mage_Directory_Model_Country` and a collection of them by `Mage_Directory_Model_Resource_Country_Collection`.  This guide assumes you are familiar with enough Magento to create a module.  Do so now.  I'll assume it is called `My_Module`.
+For this extended example let's develop a countries API.  The existing Directory module helpfully provides much of what we need.  In particular; a single country is represented by `Mage_Directory_Model_Country` and a collection of them by `Mage_Directory_Model_Resource_Country_Collection`.  This guide assumes you are familiar enough with Magento to create a module.  Do so now.  I'll assume it is called `My_Module`.
 
 ## app/code/local/My/Module/etc/api2.xml
 
