@@ -88,7 +88,7 @@ For this extended example let's develop a countries API.  The existing Directory
 
 The model alias `my_module/country` leads to the class `My_Module_Model_Country` which is principally used to query the available attributes.  It must extend `Mage_Api2_Model_Resource`.
 
-The model alias is also used to build other class names like `my_module/country_rest_{user}_v{operation}`.  e.g. a guest user making a GET request causes this class to be instantiated: `My_Module_Model_Country_Rest_Guest_V1`.
+The model alias is also used to build other class names like `my_module/country_rest_{user}_v{version}`.  e.g. a guest user making a GET request causes this class to be instantiated: `My_Module_Model_Country_Rest_Guest_V1`.
 
 ### Attributes
 
