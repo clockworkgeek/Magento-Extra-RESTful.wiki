@@ -351,7 +351,6 @@ class My_Module_Model_Country_Rest_Admin_V1 extends My_Module_Model_Country
         foreach ($collection as $id)
         {
             $this->getWorkingModel()->loadByCode($id)->delete();
-            $this->_successMessage('Deleted', Mage_Api2_Model_Server::HTTP_OK)
         }
         // responds with a simple '200 OK' and no body
     }
