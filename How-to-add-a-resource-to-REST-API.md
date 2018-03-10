@@ -15,7 +15,8 @@ For this extended example let's develop a countries API.  The existing Directory
         <resources>
             <country translate="title" module="my_module">
                 <group>core</group>
-                <!-- Can be a resource group like defined above, or another resource defined previously -->
+                <!-- Can be a resource group like defined above,
+                     or another resource defined previously -->
 
                 <model>my_module/country</model>
                 <!-- Alias of model which extends Mage_Api2_Model_Resource -->
@@ -24,10 +25,10 @@ For this extended example let's develop a countries API.  The existing Directory
                 <!-- Alias of model which extends Mage_Core_Model_Abstract -->
 
                 <title>Country</title>
-                <!-- Title will be seen by admin in System > Web Services > REST - Roles -->
+                <!-- Title will be seen in System > Web Services > REST - Roles -->
 
                 <sort_order>100</sort_order>
-                <!-- Sort orders are relative to other resources defined in api2.xml -->
+                <!-- Sort orders are relative to other resources -->
 
                 <privileges>
                     <guest>
@@ -41,8 +42,8 @@ For this extended example let's develop a countries API.  The existing Directory
                     </admin>
                 </privileges>
                 <!-- There are three user types; guest, customer, and admin -->
-                <!-- Each level has four access rights; create, retrieve, update, and delete -->
-                <!-- "1" is used as a truthful value, "0" or an empty node would disable this access -->
+                <!-- Users have 4 accesses; create, retrieve, update, and delete -->
+                <!-- "1" is used as a truthful value, "0" would disable this access -->
 
                 <attributes>
                     <country_id>ID</country_id>
@@ -50,8 +51,9 @@ For this extended example let's develop a countries API.  The existing Directory
                     <iso3_code>3-letter code</iso3_code>
                     <name>Name</name>
                 </attributes>
-                <!-- Each attribute key will be a field or column in the output -->
-                <!-- Attribute values will be seen by admin in System > Web Services > REST - Attributes -->
+                <!-- Each attribute key will be a field in the output -->
+                <!-- Attribute values will be seen by admin in
+                     System > Web Services > REST - Attributes -->
 
                 <entity_only_attributes />
                 <exclude_attributes />
@@ -73,11 +75,11 @@ For this extended example let's develop a countries API.  The existing Directory
                         <action_type>collection</action_type>
                     </route_collection_with_store>
                 </routes>
-                <!-- Route names like "route_entity" are arbitrary but must be unique per resource -->
+                <!-- Route names must be unique per resource -->
                 <!-- Action types must be "entity" or "collection" -->
 
                 <versions>1</versions>
-                <!-- At least one version is required here and will be used later -->
+                <!-- At least one version is required here -->
             </country>
         </resources>
     </api2>
@@ -218,7 +220,7 @@ class My_Module_Model_Country extends Mage_Api2_Model_Resource
         }
 
         $country->getName();
-        // country does not get it's name from DB and must look it up from locale files
+        // country gets it's name from locale files, not the database
         // this is a good place to perform post-load processing
 
         return $country->toArray();
@@ -240,7 +242,7 @@ class My_Module_Model_Country extends Mage_Api2_Model_Resource
 
         $storeId = $this->_getStore()->getId();
         // store ID is parsed from the request URL path /api/rest/countries/store/:store
-        // when client does not request a store it will default to the main store view
+        // when client does not request a store it will assume the default store view
 
         $collection->loadByStore($storeId);
         // loadByStore() is specific to Mage_Directory_Model_Resource_Country_Collection
@@ -310,6 +312,7 @@ class My_Module_Model_Country_Rest_Admin_V1 extends My_Module_Model_Country
         return $this->_getLocation($model);
         // sets a Location header with an URL like /api/rest/countries/:id
         // the route must be defined with ":id" and no other variable names
+        // it's XML node must be "<route_entity>"
     }
 
     protected function _multiCreate($collection)
@@ -333,7 +336,7 @@ class My_Module_Model_Country_Rest_Admin_V1 extends My_Module_Model_Country
     {
         foreach ($collection as $data)
         {
-            $this->getWorkingModel()->loadByCode($data['country_id'])->setData($data)->save();
+            $this->getWorkingModel()->load($data['country_id'])->setData($data)->save();
             $this->_successMessage('Updated', Mage_Api2_Model_Server::HTTP_OK)
         }
         // responds with JSON or XML document that has several 'Updated' messages
