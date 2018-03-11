@@ -48,7 +48,7 @@ Probably for admin only.
 Mostly for admins' benefit but also for error messages.
 - [x] **Flat tables**  
 Currently only for categories and products.  Need to restrict attributes used.
-- **Link header for pagination**  
+- [x] **Link header for pagination**  
 [RFC5988](https://tools.ietf.org/html/rfc5988)  
 [Example](https://developer.github.com/v3/#pagination)
 - **Catalog search**  
