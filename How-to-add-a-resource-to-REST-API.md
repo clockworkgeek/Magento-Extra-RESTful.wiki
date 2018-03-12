@@ -355,7 +355,7 @@ class My_Module_Model_Country_Rest_Admin_V1 extends My_Module_Model_Country
         {
             $this->getWorkingModel()->loadByCode($id)->delete();
         }
-        // responds with a simple '200 OK' and no body
+        // responds with a '207 Multi-Status' but no body
     }
 }
 ```
