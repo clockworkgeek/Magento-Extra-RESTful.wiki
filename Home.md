@@ -57,6 +57,7 @@ Different from merely querying a product list, multiple fields are covered and t
 How does each customer know who they are?
 - **Split into more projects**  
 Maybe there are too many resources.  Maybe devs don't want to install all at once.
+- **Sandbox mode**
 
 ## Bookmarks
 - <https://github.com/Vinai/VinaiKopp_Api2SessionAuthAdapter>  
