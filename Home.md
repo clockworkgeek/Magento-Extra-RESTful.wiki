@@ -26,7 +26,7 @@
 - [x] Customers ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/customer/customer.html), [REST](http://devdocs.magento.com/guides/m1x/api/rest/Resources/resource_customers.html))
 - [x] Customers / Address ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/customer/customerAddress/customerAddress.html), [REST](http://devdocs.magento.com/guides/m1x/api/rest/Resources/resource_customer_addresses.html))
 - [ ] Customers / Groups ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/customer/customer_group.html))
-- [ ] Directory of countries and regions ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/directory/directory.html))
+- [ ] Directory of countries and regions ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/directory/directory.html), [tutorial](https://github.com/clockworkgeek/Magento-Extra-RESTful/wiki/How-to-add-a-resource-to-REST-API))
 - [x] Inventory ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalogInventory/Inventory.html), [REST](http://devdocs.magento.com/guides/m1x/api/rest/Resources/inventory.html))
 - [ ] Newsletters
 - [ ] Reports
@@ -36,7 +36,7 @@
 - [ ] Sales Orders / Shipments ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/sales/salesOrderShipment/salesOrderShipment.html))
 
 ### More features to think about
-- **Documentation**
+- [x] **Documentation**
 - **Caching**  
 At minimum there should be one of `ETag` or `Last-Modified` header.  Also `Cache-Control: public` for not-so-dynamic shared resources such as Catalog data.  Cart data is private and dynamic so definitely no caching there.  Customer orders are private but mostly static so can be cached.  Web server and client handle negotiation between them but Apache still calls PHP then possibly discards the body, we can save some processing by checking conditional headers too.
 - **composer.json and other publishing**
