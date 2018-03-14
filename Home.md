@@ -37,9 +37,9 @@
 
 ### More features to think about
 - [x] **Documentation**
-- **Caching**  
+- [x] **Caching**  
 At minimum there should be one of `ETag` or `Last-Modified` header.  Also `Cache-Control: public` for not-so-dynamic shared resources such as Catalog data.  Cart data is private and dynamic so definitely no caching there.  Customer orders are private but mostly static so can be cached.  Web server and client handle negotiation between them but Apache still calls PHP then possibly discards the body, we can save some processing by checking conditional headers too.
-- **composer.json and other publishing**
+- [x] **composer.json**
 - **Wrap Api resources as Api2 resources**  
 Use SOAP code but not require SOAP permissions and get some validation for free.
 - **Multi-calls**  
