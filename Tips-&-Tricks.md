@@ -61,7 +61,7 @@ API filters have an arcane syntax due to their reliance on PHP array structures 
 ```
 <?php
 $query = http_build_query([
-    'attrs' => ['name', 'url_path'],
+    'attrs' => ['name', 'url'],
     'filter' => [
         ['attribute' => 'level', 'gt' => 1],
         // more filters here are ANDed together
@@ -70,29 +70,29 @@ $query = http_build_query([
 echo '/api/rest/category_trees?', $query;
 ```
 
-This produces an unwieldily looking string (`/api/rest/category_trees?attrs%5B0%5D=name&attrs%5B1%5D=url_path&filter%5B0%5D%5Battribute%5D=level&filter%5B0%5D%5Bgt%5D=1`) but the result is perfect:
+This produces an unwieldily looking string (`/api/rest/category_trees?attrs%5B0%5D=name&attrs%5B1%5D=url&filter%5B0%5D%5Battribute%5D=level&filter%5B0%5D%5Bgt%5D=1`) but the result is perfect:
 
 ```
 [
     {
         "name": "Women",
-        "url_path": "women.html",
+        "url": "http://example.com/women.html",
         "children": [
             {
                 "name": "Tops & Blouses",
-                "url_path": "women/tops-blouses.html"
+                "url": "http://example.com/women/tops-blouses.html"
             },
             {
                 "name": "Pants & Denim",
-                "url_path": "women/pants-denim.html"
+                "url": "http://example.com/women/pants-denim.html"
             },
             {
                 "name": "Dresses & Skirts",
-                "url_path": "women/dresses-skirts.html"
+                "url": "http://example.com/women/dresses-skirts.html"
             },
             {
                 "name": "New Arrivals",
-                "url_path": "women/new-arrivals.html"
+                "url": "http://example.com/women/new-arrivals.html"
             }
         ]
     },
