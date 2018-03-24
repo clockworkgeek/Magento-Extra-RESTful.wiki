@@ -102,3 +102,7 @@ This produces an unwieldily looking string (`/api/rest/category_trees?attrs%5B0%
 ## Learn about Magento collections
 
 The filter used above isn't well explained and the [official documents](http://devdocs.magento.com/guides/m1x/api/rest/get_filters.html) don't do a better job.  The necessary array syntax is best explained in [Varien Data Collections by Alan Storm](http://devdocs.magento.com/guides/m1x/magefordev/mage-for-dev-8.html#other-comparison-operators).
+
+## Use Guest Access Where Possible
+
+Responses are cached more efficiently when there is no `Authorization` header.  If a customer's view of a resource is the same as a guest's, such as with categories, then it is preferable to only request as a guest user.
