@@ -20,7 +20,7 @@ Magento does not understand a missing header to be the same as `Accept: */*` whi
 
 If you request fewer attributes then the server has less work to do and less data to transmit.  It is not necessary to adjust settings in "System > Web Services > REST - Attributes".  Instead, have your client add an `attrs` query parameter.  For example, the minimum data you need to build a menu might just be:
 
-    GET /api/rest/category_trees?attrs=name,url_path
+    GET /api/rest/category_trees?attrs=name,url
 
 The response is then something like this:
 
@@ -31,23 +31,23 @@ The response is then something like this:
         "children": [
             {
                 "name": "Women",
-                "url_path": "women.html",
+                "url": "http://example.com/women.html",
                 "children": [
                     {
                         "name": "Tops & Blouses",
-                        "url_path": "women/tops-blouses.html"
+                        "url": "http://example.com/women/tops-blouses.html"
                     },
                     {
                         "name": "Pants & Denim",
-                        "url_path": "women/pants-denim.html"
+                        "url": "http://example.com/women/pants-denim.html"
                     },
                     {
                         "name": "Dresses & Skirts",
-                        "url_path": "women/dresses-skirts.html"
+                        "url": "http://example.com/women/dresses-skirts.html"
                     },
                     {
                         "name": "New Arrivals",
-                        "url_path": "women/new-arrivals.html"
+                        "url": "http://example.com/women/new-arrivals.html"
                     }
                 ]
             },
