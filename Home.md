@@ -2,6 +2,8 @@
 
 - [x] Core / Stores ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/miscellaneous/store.list.html))
 - [ ] Core / Magento info ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/miscellaneous/magento.info.html))
+- [ ] Core / Notification Inbox
+- [ ] Core / Translations
 - [x] Core / URL Rewrites (incomplete)
 - [x] Catalog / Category ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogCategory/catalogCategory.html))
 - [x] Catalog / Category Tree ([SOAP](http://devdocs.magento.com/guides/m1x/api/soap/catalog/catalogCategory/catalog_category.tree.html))
