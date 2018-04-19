@@ -60,6 +60,7 @@ How does each customer know who they are?
 - **Split into more projects**  
 Maybe there are too many resources.  Maybe devs don't want to install all at once.
 - **Sandbox mode**
+- **Cache and Index Management**
 
 ## Bookmarks
 - <https://github.com/Vinai/VinaiKopp_Api2SessionAuthAdapter>  
