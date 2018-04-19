@@ -351,9 +351,9 @@ class My_Module_Model_Country_Rest_Admin_V1 extends My_Module_Model_Country
 
     protected function _multiDelete($collection)
     {
-        foreach ($collection as $id)
+        foreach ($collection as $data)
         {
-            $this->getWorkingModel()->loadByCode($id)->delete();
+            $this->getWorkingModel()->load($data['country_id'])->delete();
         }
         // responds with a '207 Multi-Status' but no body
     }
